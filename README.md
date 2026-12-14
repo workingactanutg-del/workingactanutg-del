@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>🔭 I'm currently working on "AI-powered applications, MeetSense AI, and Data Analytics projects".<br><br>👯 I'm looking to collaborate on "Software Development, AI/ML, Python, SQL, and Data Analytics projects".<br><br>🤝 I'm looking for help with System Design, Advanced SQL, Machine Learning, and Full-Stack Development.<br><br>🌱 I'm currently learning "Data Structures & Algorithms, Advanced Python, Machine Learning, and Software Engineering concepts".<br><br>💬 Ask me about Python, Java, SQL, Power BI, Excel, Web Development, and Data Analytics.<br><br>⚡ Fun fact: I enjoy building software solutions and transforming complex data into meaningful insights!
+👋 About Me<br><br>🔭 I'm currently working on "AI-powered applications, MeetSense AI, and Data Analytics projects".<br><br>👯 I'm looking to collaborate on "Software Development, AI/ML, Python, SQL, and Data Analytics projects".<br><br>🤝 I'm looking for help with System Design, Advanced SQL, Machine Learning, and Full-Stack Development.<br><br>🌱 I'm currently learning "Data Structures & Algorithms, Advanced Python, Machine Learning, and Software Engineering concepts".<br><br>💬 Ask me about Python, Java, SQL, Power BI, Excel, Web Development, and Data Analytics.<br><br>⚡ Fun fact: I enjoy building software solutions and transforming complex data into meaningful insights!
 
 
 ## 🌐 Socials:
